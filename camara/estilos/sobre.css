@@ -1,0 +1,282 @@
+/* ===== Mensagem de última visita ===== */
+
+.visita {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    background-color: #fbf3df;
+    border-left: 4px solid var(--secundaria);
+    border-radius: 0.5rem;
+}
+
+.visita[hidden] {
+    display: none;
+}
+
+.visita p {
+    font-weight: 600;
+    color: var(--primaria-escura);
+}
+
+.visita button {
+    flex-shrink: 0;
+    min-width: 44px;
+    padding: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.visita button:hover {
+    color: var(--texto);
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+}
+
+
+.dados h2,
+.por-que h2,
+.galeria>h2 {
+    color: var(--primaria);
+}
+
+.fatos {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.fatos div {
+    padding: 0.75rem 1rem;
+    background-color: var(--claro);
+    border-left: 4px solid var(--secundaria);
+    border-radius: 0.5rem;
+}
+
+.fatos dt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--suave);
+}
+
+.fatos dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+.por-que {
+    align-content: start;
+}
+
+.por-que .botao {
+    justify-self: start;
+    align-self: start;
+}
+
+.galeria {
+    display: grid;
+    gap: 1rem;
+}
+
+
+.cartoes-interesse {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "c1"
+        "c2"
+        "c3"
+        "c4"
+        "c5"
+        "c6"
+        "c7"
+        "c8";
+}
+
+.interesse:nth-child(1) {
+    grid-area: c1;
+}
+
+.interesse:nth-child(2) {
+    grid-area: c2;
+}
+
+.interesse:nth-child(3) {
+    grid-area: c3;
+}
+
+.interesse:nth-child(4) {
+    grid-area: c4;
+}
+
+.interesse:nth-child(5) {
+    grid-area: c5;
+}
+
+.interesse:nth-child(6) {
+    grid-area: c6;
+}
+
+.interesse:nth-child(7) {
+    grid-area: c7;
+}
+
+.interesse:nth-child(8) {
+    grid-area: c8;
+}
+
+.interesse {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    padding: 1rem;
+}
+
+.interesse h2 {
+    font-size: 1.2rem;
+    color: var(--primaria-escura);
+}
+
+.interesse figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.interesse img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.interesse address {
+    font-size: 0.9rem;
+    font-style: normal;
+    color: var(--suave);
+}
+
+.interesse p {
+    font-size: 0.95rem;
+}
+
+.interesse button {
+    justify-self: start;
+    align-self: end;
+}
+
+.interesse button:hover {
+    color: var(--texto);
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+}
+
+
+@media (min-width: 641px) {
+
+    .cartoes-interesse {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "c1 c1"
+            "c2 c3"
+            "c4 c5"
+            "c6 c6"
+            "c7 c8";
+    }
+
+    /* Efeito ao passar o mouse nas imagens (não é aplicado no celular) */
+    .interesse img {
+        transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    .interesse img:hover {
+        transform: scale(1.08);
+        filter: saturate(1.4) contrast(1.05);
+    }
+}
+
+
+@media (min-width: 1025px) {
+
+    .cartoes-interesse {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "c1 c1 c2 c3"
+            "c4 c5 c5 c6"
+            "c7 c7 c8 c8";
+    }
+
+    main.sobre {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    main.sobre .hero,
+    main.sobre .visita,
+    main.sobre .galeria {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .interesse img {
+        transition: none;
+    }
+}
+
+
+/* ===== "Saiba mais" ===== */
+
+dialog {
+    width: min(92vw, 28rem);
+    padding: 0;
+    color: var(--texto);
+    background-color: var(--branco);
+    border: 2px solid var(--primaria);
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 30px #00000040;
+}
+
+dialog::backdrop {
+    background-color: #0a364299;
+}
+
+.modal-corpo {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1.25rem;
+}
+
+.modal-topo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px dashed var(--suave);
+}
+
+.modal-topo h2 {
+    color: var(--primaria-escura);
+}
+
+.modal-corpo address {
+    font-size: 0.9rem;
+    font-style: normal;
+    color: var(--suave);
+}
+
+.fechar {
+    flex-shrink: 0;
+    min-width: 44px;
+    padding: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.fechar:hover {
+    color: var(--texto);
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+}

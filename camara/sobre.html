@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Osasco | Câmara de Comércio de Osasco</title>
+    <meta name="description"
+        content="Conheça Osasco: dados da cidade, história e oito lugares de interesse para visitantes e futuros associados da Câmara de Comércio de Osasco.">
+    <meta name="author" content="Debora Queiroz">
+
+    <!-- Open Graph (Facebook) -->
+    <meta property="og:title" content="Sobre Osasco | Câmara de Comércio de Osasco">
+    <meta property="og:description"
+        content="Conheça Osasco: dados da cidade, história e oito lugares de interesse para visitantes e futuros associados da Câmara de Comércio de Osasco.">
+    <meta property="og:image" content="https://debora1207.github.io/wdd231/camara/imagens/camara-og.jpg">
+    <meta property="og:url" content="https://debora1207.github.io/wdd231/camara/sobre.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="estilos/normalize.css">
+    <link rel="stylesheet" href="estilos/telas-pequenas.css">
+    <link rel="stylesheet" href="estilos/telas-grandes.css">
+    <link rel="stylesheet" href="estilos/sobre.css">
+
+    <script src="scripts/navegacao.js" defer></script>
+    <script src="scripts/data.js" defer></script>
+    <script type="module" src="scripts/sobre.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <div class="barra">
+            <div class="marca">
+                <img src="imagens/logo-camara.webp" alt="Logotipo da Câmara de Comércio de Osasco" width="84"
+                    height="56">
+                <span>Câmara de Comércio de Osasco</span>
+            </div>
+            <button id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menuPrincipal">&#9776;</button>
+        </div>
+        <nav id="menuPrincipal" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+                <li><a href="diretorio.html">Diretório</a></li>
+                <li><a href="associacao.html">Associe-se</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="sobre">
+        <section class="hero">
+            <p class="chamada">Nossa cidade</p>
+            <h1>Conheça Osasco</h1>
+            <p>Uma cidade com história, forte vocação para o comércio e serviços e muitos lugares para visitar.
+                Veja por que Osasco é um ótimo lugar para fazer negócios.</p>
+        </section>
+
+        <div id="areaVisita" class="visita" hidden>
+            <p id="mensagemVisita" role="status"></p>
+            <button id="fecharVisita" type="button" aria-label="Fechar mensagem">&times;</button>
+        </div>
+
+        <section class="bloco dados" aria-labelledby="titulo-dados">
+            <h2 id="titulo-dados">Osasco em números</h2>
+            <dl class="fatos">
+                <div>
+                    <dt>População</dt>
+                    <dd>761.441 habitantes (IBGE 2026)</dd>
+                </div>
+                <div>
+                    <dt>Área</dt>
+                    <dd>Cerca de 65 km²</dd>
+                </div>
+                <div>
+                    <dt>Emancipação política</dt>
+                    <dd>19 de fevereiro de 1962</dd>
+                </div>
+                <div>
+                    <dt>Localização</dt>
+                    <dd>Região Metropolitana de São Paulo, a oeste da capital</dd>
+                </div>
+                <div>
+                    <dt>Marco histórico</dt>
+                    <dd>Primeiro voo documentado da América Latina, em 1910</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="bloco por-que" aria-labelledby="titulo-por-que">
+            <h2 id="titulo-por-que">Por que fazer parte da Câmara?</h2>
+            <p>Osasco tem um comércio ativo, concentrado em áreas como o Calçadão e o Centro, e fica ao lado da maior
+                cidade do país. Ao se associar à Câmara, a sua empresa se conecta a outros empresários locais,
+                participa de eventos e ganha visibilidade junto a moradores e visitantes.</p>
+            <a class="botao" href="associacao.html">Associe-se à Câmara</a>
+        </section>
+
+        <section class="galeria" aria-labelledby="titulo-galeria">
+            <h2 id="titulo-galeria">Lugares de interesse</h2>
+            <div id="cartoes" class="cartoes-interesse"></div>
+        </section>
+    </main>
+
+    <dialog id="modalInteresse" aria-labelledby="modalTitulo">
+        <div class="modal-corpo">
+            <div class="modal-topo">
+                <h2 id="modalTitulo"></h2>
+                <button type="button" class="fechar" aria-label="Fechar janela">&times;</button>
+            </div>
+            <address id="modalEndereco"></address>
+            <p id="modalDetalhes"></p>
+        </div>
+    </dialog>
+
+    <footer>
+        <div class="rodape-grade">
+            <div class="contato">
+                <h2>Contato</h2>
+                <address>
+                    Câmara de Comércio de Osasco<br>
+                    Av. das Flores, 1000 &ndash; Osasco, SP<br>
+                    <a href="tel:+551136000000">(11) 3600-0000</a><br>
+                    <a href="mailto:contato@camaraosasco.example">contato@camaraosasco.example</a>
+                </address>
+            </div>
+            <div class="redes-sociais">
+                <h2>Siga-nos</h2>
+                <ul class="redes" aria-label="Redes sociais">
+                    <li>
+                        <a href="https://www.facebook.com/" aria-label="Facebook da Câmara" target="_blank"
+                            rel="noopener">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V13h2.7v8z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/deboraabqueiroz" aria-label="LinkedIn" target="_blank"
+                            rel="noopener">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="desenvolvimento">
+                <h2>Desenvolvimento</h2>
+                <p>&copy; <span id="anoAtual"></span> Debora Queiroz</p>
+                <p>WDD 231</p>
+                <p id="ultimaModificacao"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
