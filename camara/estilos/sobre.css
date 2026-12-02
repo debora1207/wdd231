@@ -28,42 +28,6 @@
     line-height: 1;
 }
 
-.visita button:hover {
-    color: var(--texto);
-    background-color: var(--ouro);
-    border-color: var(--ouro);
-}
-
-
-.dados h2,
-.por-que h2,
-.galeria>h2 {
-    color: var(--primaria);
-}
-
-.fatos {
-    display: grid;
-    gap: 0.75rem;
-    margin: 0;
-}
-
-.fatos div {
-    padding: 0.75rem 1rem;
-    background-color: var(--claro);
-    border-left: 4px solid var(--secundaria);
-    border-radius: 0.5rem;
-}
-
-.fatos dt {
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--suave);
-}
-
-.fatos dd {
-    margin: 0;
-    font-weight: 600;
-}
 
 .por-que {
     align-content: start;
@@ -95,37 +59,6 @@
         "c8";
 }
 
-.interesse:nth-child(1) {
-    grid-area: c1;
-}
-
-.interesse:nth-child(2) {
-    grid-area: c2;
-}
-
-.interesse:nth-child(3) {
-    grid-area: c3;
-}
-
-.interesse:nth-child(4) {
-    grid-area: c4;
-}
-
-.interesse:nth-child(5) {
-    grid-area: c5;
-}
-
-.interesse:nth-child(6) {
-    grid-area: c6;
-}
-
-.interesse:nth-child(7) {
-    grid-area: c7;
-}
-
-.interesse:nth-child(8) {
-    grid-area: c8;
-}
 
 .interesse {
     display: grid;
@@ -152,12 +85,6 @@
     object-fit: cover;
 }
 
-.interesse address {
-    font-size: 0.9rem;
-    font-style: normal;
-    color: var(--suave);
-}
-
 .interesse p {
     font-size: 0.95rem;
 }
@@ -165,12 +92,6 @@
 .interesse button {
     justify-self: start;
     align-self: end;
-}
-
-.interesse button:hover {
-    color: var(--texto);
-    background-color: var(--ouro);
-    border-color: var(--ouro);
 }
 
 
@@ -186,7 +107,6 @@
             "c7 c8";
     }
 
-    /* Efeito ao passar o mouse nas imagens (não é aplicado no celular) */
     .interesse img {
         transition: transform 0.4s ease, filter 0.4s ease;
     }
@@ -223,60 +143,4 @@
     .interesse img {
         transition: none;
     }
-}
-
-
-/* ===== "Saiba mais" ===== */
-
-dialog {
-    width: min(92vw, 28rem);
-    padding: 0;
-    color: var(--texto);
-    background-color: var(--branco);
-    border: 2px solid var(--primaria);
-    border-radius: 0.75rem;
-    box-shadow: 0 8px 30px #00000040;
-}
-
-dialog::backdrop {
-    background-color: #0a364299;
-}
-
-.modal-corpo {
-    display: grid;
-    gap: 0.75rem;
-    padding: 1.25rem;
-}
-
-.modal-topo {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 1rem;
-    padding-bottom: 0.75rem;
-    border-bottom: 1px dashed var(--suave);
-}
-
-.modal-topo h2 {
-    color: var(--primaria-escura);
-}
-
-.modal-corpo address {
-    font-size: 0.9rem;
-    font-style: normal;
-    color: var(--suave);
-}
-
-.fechar {
-    flex-shrink: 0;
-    min-width: 44px;
-    padding: 0;
-    font-size: 1.5rem;
-    line-height: 1;
-}
-
-.fechar:hover {
-    color: var(--texto);
-    background-color: var(--ouro);
-    border-color: var(--ouro);
 }

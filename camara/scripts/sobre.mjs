@@ -10,9 +10,11 @@ const mensagemVisita = document.querySelector('#mensagemVisita');
 const fecharVisita = document.querySelector('#fecharVisita');
 
 
-function criarCartao(ponto) {
+function criarCartao(ponto, indice) {
     const cartao = document.createElement('article');
     cartao.classList.add('cartao', 'interesse');
+    // Nome da área da grade (c1 a c8) usada em grid-template-areas no sobre.css
+    cartao.style.gridArea = `c${indice + 1}`;
 
     const titulo = document.createElement('h2');
     titulo.textContent = ponto.nome;
@@ -42,7 +44,7 @@ function criarCartao(ponto) {
 }
 
 function exibirCartoes() {
-    pontosInteresse.forEach((ponto) => cartoes.appendChild(criarCartao(ponto)));
+    pontosInteresse.forEach((ponto, indice) => cartoes.appendChild(criarCartao(ponto, indice)));
 }
 
 
@@ -55,6 +57,7 @@ function abrirModal(ponto) {
 
 modal.querySelector('.fechar').addEventListener('click', () => modal.close());
 
+// Fecha ao clicar fora da janela (a tecla Esc já funciona por padrão)
 modal.addEventListener('click', (evento) => {
     if (evento.target === modal) {
         modal.close();

@@ -39,6 +39,10 @@ address {
     margin: 0;
 }
 
+address {
+    font-style: normal;
+}
+
 h1,
 h2 {
     font-family: var(--fonte-titulo);
@@ -215,6 +219,14 @@ main {
     gap: 0.75rem;
 }
 
+.formulario h2,
+.niveis h2,
+.dados h2,
+.por-que h2,
+.galeria>h2 {
+    color: var(--primaria);
+}
+
 .contagem,
 .subtitulo,
 .eventos p,
@@ -311,12 +323,17 @@ main {
 
 .endereco,
 .telefone,
-.site {
+.site,
+.eventos p,
+.interesse address,
+.modal-corpo address {
     font-size: 0.9rem;
 }
 
 .endereco,
-.telefone {
+.telefone,
+.interesse address,
+.modal-corpo address {
     color: var(--suave);
 }
 
@@ -412,10 +429,6 @@ main {
     border-radius: 0.5rem;
 }
 
-.eventos p {
-    font-size: 0.9rem;
-}
-
 .clima-atual {
     display: flex;
     align-items: center;
@@ -477,7 +490,6 @@ footer h2 {
 footer p,
 footer address {
     font-size: 0.9rem;
-    font-style: normal;
 }
 
 footer a {
@@ -500,11 +512,77 @@ footer a {
 }
 
 
+dialog {
+    width: min(92vw, 28rem);
+    padding: 0;
+    color: var(--texto);
+    background-color: var(--branco);
+    border: 2px solid var(--primaria);
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 30px #00000040;
+}
+
+dialog::backdrop {
+    background-color: #0a364299;
+}
+
+.modal-corpo {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1.25rem;
+}
+
+.modal-topo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px dashed var(--suave);
+}
+
+.modal-topo h2 {
+    color: var(--primaria-escura);
+}
+
+.fechar {
+    flex-shrink: 0;
+    min-width: 44px;
+    padding: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.resumo {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.resumo div {
+    padding: 0.75rem 1rem;
+    background-color: var(--claro);
+    border-left: 4px solid var(--secundaria);
+    border-radius: 0.5rem;
+}
+
+.resumo dt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--suave);
+}
+
+.resumo dd {
+    margin: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
 nav a:hover,
 nav a[aria-current="page"]:hover,
-.alternar button:hover,
+button:hover,
 .alternar button[aria-pressed="true"]:hover,
-#botaoMenu:hover,
 .redes a:hover {
     color: var(--texto);
     background-color: var(--ouro);
