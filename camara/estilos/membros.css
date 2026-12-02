@@ -1,0 +1,82 @@
+.grade,
+.lista {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.area-logo {
+    display: grid;
+    justify-items: center;
+    gap: 0.6rem;
+    padding: 1.25rem 1rem 1rem;
+    background-color: var(--claro);
+}
+
+.area-logo img {
+    width: 120px;
+    height: 120px;
+    padding: 0.75rem;
+    object-fit: contain;
+    background-color: var(--branco);
+    border-radius: 0.75rem;
+}
+
+.cidade-topo {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--suave);
+}
+
+.corpo {
+    display: grid;
+    gap: 0.4rem;
+    padding: 1.25rem;
+}
+
+.titulo {
+    display: grid;
+    justify-items: start;
+    gap: 0.2rem;
+}
+
+.categoria {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primaria);
+}
+
+.nivel {
+    padding: 0.1rem 0.7rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background-color: var(--nivel);
+    border-radius: 1rem;
+}
+
+.nivel-1 {
+    --nivel: #dfe9e6;
+}
+
+.nivel-2 {
+    --nivel: #d3d8dc;
+}
+
+.nivel-3 {
+    --nivel: var(--ouro);
+}
+
+.site {
+    overflow-wrap: anywhere;
+}
+
+.endereco,
+.telefone,
+.site {
+    font-size: 0.9rem;
+}
+
+.endereco,
+.telefone {
+    color: var(--suave);
+}

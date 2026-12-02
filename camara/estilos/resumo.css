@@ -1,0 +1,32 @@
+.resumo {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.resumo div {
+    padding: 0.75rem 1rem;
+    background-color: var(--claro);
+    border-left: 4px solid var(--secundaria);
+    border-radius: 0.5rem;
+}
+
+.resumo dt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--suave);
+}
+
+.resumo dd {
+    margin: 0;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.agradecimento .bloco {
+    max-width: 40rem;
+}
+
+.botao-voltar {
+    justify-self: start;
+}

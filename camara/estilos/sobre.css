@@ -38,6 +38,12 @@
     align-self: start;
 }
 
+.interesse address,
+.modal-corpo address {
+    font-size: 0.9rem;
+    color: var(--suave);
+}
+
 .galeria {
     display: grid;
     gap: 1rem;
@@ -106,6 +112,7 @@
             "c6 c6"
             "c7 c8";
     }
+
 
     .interesse img {
         transition: transform 0.4s ease, filter 0.4s ease;
