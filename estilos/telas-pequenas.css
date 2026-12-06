@@ -588,3 +588,153 @@ button:hover,
     background-color: var(--ouro);
     border-color: var(--ouro);
 }
+
+
+/* ==========================================================
+   PORTFÓLIO (index.html): Sobre Mim, Foto, Cursos e modal
+   ========================================================== */
+
+.sobre h2,
+.foto h2,
+.certificado h2 {
+    margin-bottom: 0.75rem;
+    color: var(--primaria);
+}
+
+.painel {
+    padding: 1.25rem;
+    background-color: var(--branco);
+    border: 1px solid var(--linha);
+    border-radius: 0.75rem;
+    box-shadow: var(--sombra);
+}
+
+.painel p+p {
+    margin-top: 0.75rem;
+}
+
+.foto .painel img {
+    display: block;
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.filtro[aria-pressed="true"] {
+    color: var(--branco);
+    background-color: var(--primaria-escura);
+    border-color: var(--primaria-escura);
+}
+
+.filtro[aria-pressed="true"]:hover {
+    color: var(--texto);
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+}
+
+/* Cartões dos cursos (grade) */
+.cartoes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+}
+
+.cartoes .cartao {
+    overflow: visible;
+    background-color: transparent;
+    border: 0;
+    border-radius: 0.5rem;
+    box-shadow: none;
+}
+
+.cartao-botao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    width: 100%;
+    min-height: 4.25rem;
+    padding: 0.75rem 1rem;
+    color: var(--suave);
+    background-color: #e3e7e8;
+    border: 2px solid #c9d1d3;
+    border-radius: 0.5rem;
+}
+
+.concluido .cartao-botao {
+    color: var(--branco);
+    background-color: var(--primaria);
+    border-color: var(--primaria);
+}
+
+.codigo {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.situacao {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--ouro);
+}
+
+.cartao-botao:hover,
+.concluido .cartao-botao:hover {
+    color: var(--texto);
+    background-color: var(--ouro);
+    border-color: var(--ouro);
+}
+
+.cartao-botao:hover .situacao {
+    color: var(--texto);
+}
+
+.total {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: var(--primaria-escura);
+}
+
+/* Modal de detalhes do curso */
+.modal-conteudo {
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.25rem;
+}
+
+.modal-conteudo h2 {
+    color: var(--primaria-escura);
+}
+
+.modal-conteudo h3 {
+    font-size: 1.1rem;
+    color: var(--primaria);
+}
+
+#fecharModal {
+    justify-self: end;
+    min-width: 44px;
+    padding: 0;
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+/* Rodapé do portfólio */
+footer>.redes {
+    padding-top: 1.5rem;
+}
+
+.rodape-info {
+    display: grid;
+    gap: 0.25rem;
+    padding: 1rem 1rem 1.5rem;
+    text-align: center;
+}

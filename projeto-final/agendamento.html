@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agendamento Recebido | Mansão dos Bichos</title>
+    <meta name="description" content="Confira os dados do seu pedido de agendamento na Mansão dos Bichos.">
+    <meta name="author" content="Debora Queiroz">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/mansao.css">
+
+    <script type="module" src="scripts/menu.mjs"></script>
+    <script type="module" src="scripts/agendamento.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <a class="marca" href="index.html">
+            <img src="imagens/logo.webp" alt="Logotipo" width="64" height="64">
+            <span>Mansão dos Bichos</span>
+        </a>
+        <button id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuPrincipal">
+            <span class="icone-menu" aria-hidden="true">&#9776;</span>
+            <span>Menu</span>
+        </button>
+        <nav id="menuPrincipal" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos e Serviços</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="painel" aria-labelledby="titulo-confirmacao">
+            <h1 id="titulo-confirmacao">Agendamento recebido</h1>
+            <p id="mensagem" aria-live="polite"></p>
+            <dl id="resumo" class="resumo"></dl>
+            <p><a href="contato.html">Voltar para o contato</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mansão dos Bichos &bull; Debora Queiroz &bull; Projeto WDD 231</p>
+        <ul>
+            <li><a href="atribuicoes.html">Atribuições</a></li>
+            <li><a href="#">Vídeo de demonstração</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

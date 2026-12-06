@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contato e Agendamento | Mansão dos Bichos</title>
+    <meta name="description"
+        content="Agende consulta veterinária, vacinação ou banho e tosa na Mansão dos Bichos. Veja endereço, horários e fale com a nossa equipe.">
+    <meta name="author" content="Debora Queiroz">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contato e Agendamento | Mansão dos Bichos">
+    <meta property="og:description"
+        content="Agende consulta veterinária, vacinação ou banho e tosa na Mansão dos Bichos. Veja endereço, horários e fale com a nossa equipe.">
+    <meta property="og:image" content="https://debora1207.github.io/wdd231/projeto-final/imagens/capa-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="400">
+    <meta property="og:url" content="https://debora1207.github.io/wdd231/projeto-final/contato.html">
+
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/mansao.css">
+
+    <script type="module" src="scripts/menu.mjs"></script>
+    <script type="module" src="scripts/contato.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <a class="marca" href="index.html">
+            <img src="imagens/logo.webp" alt="Logotipo" width="64" height="64">
+            <span>Mansão dos Bichos</span>
+        </a>
+        <button id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuPrincipal">
+            <span class="icone-menu" aria-hidden="true">&#9776;</span>
+            <span>Menu</span>
+        </button>
+        <nav id="menuPrincipal" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos e Serviços</a></li>
+                <li><a href="contato.html" aria-current="page">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contato e Agendamento</h1>
+
+        <div class="contato-grade">
+            <section class="formulario" aria-labelledby="titulo-agendar">
+                <h2 id="titulo-agendar">Agende o atendimento</h2>
+                <p>Preencha os dados abaixo e entraremos em contato para confirmar o horário. Os campos marcados com *
+                    são obrigatórios.</p>
+
+                <form action="agendamento.html" method="get">
+                    <fieldset>
+                        <legend>Seus dados</legend>
+                        <div class="campo">
+                            <label for="nome">Nome completo *</label>
+                            <input type="text" id="nome" name="nome" autocomplete="name" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefone">Telefone com DDD *</label>
+                            <input type="tel" id="telefone" name="telefone" autocomplete="tel"
+                                pattern="\(?\d{2}\)?\s?\d{4,5}-?\d{4}" title="Exemplo: (11) 91234-5678" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Seu pet</legend>
+                        <div class="campo">
+                            <label for="pet">Nome do pet *</label>
+                            <input type="text" id="pet" name="pet" required>
+                        </div>
+                        <div class="campo">
+                            <span id="rotulo-animal">Tipo de animal *</span>
+                            <div class="opcoes" role="radiogroup" aria-labelledby="rotulo-animal">
+                                <label><input type="radio" name="animal" value="cao" required> Cão</label>
+                                <label><input type="radio" name="animal" value="gato"> Gato</label>
+                                <label><input type="radio" name="animal" value="outro"> Outro</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Atendimento</legend>
+                        <div class="campo">
+                            <label for="servico">Serviço *</label>
+                            <select id="servico" name="servico" required>
+                                <option value="">Selecione</option>
+                                <option value="consulta">Consulta veterinária</option>
+                                <option value="banho">Banho e tosa</option>
+                                <option value="vacina">Vacinação</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="data">Data preferida *</label>
+                            <input type="date" id="data" name="data" required>
+                        </div>
+                        <div class="campo">
+                            <span id="rotulo-periodo">Período *</span>
+                            <div class="opcoes" role="radiogroup" aria-labelledby="rotulo-periodo">
+                                <label><input type="radio" name="periodo" value="manha" required> Manhã</label>
+                                <label><input type="radio" name="periodo" value="tarde"> Tarde</label>
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label for="observacoes">Observações</label>
+                            <textarea id="observacoes" name="observacoes" maxlength="300"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <button class="botao" type="submit">Agendar</button>
+                </form>
+            </section>
+
+            <div class="lateral">
+                <section class="painel" aria-labelledby="titulo-local">
+                    <h2 id="titulo-local">Onde estamos</h2>
+                    <address>
+                        Rua das Palmeiras, 120 – São Paulo, SP<br>
+                        Telefone: (11) 4000-0000<br>
+                        E-mail: contato@mansaodosbichos.com.br
+                    </address>
+                </section>
+
+                <section class="painel" aria-labelledby="titulo-horarios">
+                    <h2 id="titulo-horarios">Horários</h2>
+                    <ul>
+                        <li>Segunda a sexta: 8h às 19h</li>
+                        <li>Sábado: 8h às 16h</li>
+                        <li>Domingo e feriados: fechado</li>
+                    </ul>
+                </section>
+
+                <section class="painel" aria-labelledby="titulo-equipe">
+                    <h2 id="titulo-equipe">Nossa equipe</h2>
+                    <ul>
+                        <li><strong>Veterinários:</strong> consultas, vacinas e acompanhamento da saúde.</li>
+                        <li><strong>Banhistas e tosadores:</strong> higiene e cuidado com carinho.</li>
+                        <li><strong>Atendimento:</strong> agendamentos, produtos e dúvidas.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mansão dos Bichos &bull; Debora Queiroz &bull; Projeto WDD 231</p>
+        <ul>
+            <li><a href="atribuicoes.html">Atribuições</a></li>
+            <li><a href="#">Vídeo de demonstração</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

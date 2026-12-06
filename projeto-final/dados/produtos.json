@@ -1,0 +1,164 @@
+[
+    {
+        "id": 1,
+        "nome": "Ração Premium para Cães Adultos 15 kg",
+        "categoria": "racoes",
+        "animal": "Cães",
+        "preco": 189.90,
+        "descricao": "Ração seca com frango e arroz para cães adultos de porte médio e grande.",
+        "imagem": "imagens/produtos/racao.svg"
+    },
+    {
+        "id": 2,
+        "nome": "Ração para Filhotes 10 kg",
+        "categoria": "racoes",
+        "animal": "Cães",
+        "preco": 149.90,
+        "descricao": "Fórmula com DHA e cálcio para apoiar o crescimento saudável dos filhotes.",
+        "imagem": "imagens/produtos/racao.svg"
+    },
+    {
+        "id": 3,
+        "nome": "Ração para Gatos Adultos Salmão 3 kg",
+        "categoria": "racoes",
+        "animal": "Gatos",
+        "preco": 79.90,
+        "descricao": "Ração seca com salmão, rica em ômega 3 para pelagem bonita e brilhante.",
+        "imagem": "imagens/produtos/racao.svg"
+    },
+    {
+        "id": 4,
+        "nome": "Ração para Gatos Castrados 3 kg",
+        "categoria": "racoes",
+        "animal": "Gatos",
+        "preco": 84.90,
+        "descricao": "Controle de peso e cuidado com a saúde urinária de gatos castrados.",
+        "imagem": "imagens/produtos/racao.svg"
+    },
+    {
+        "id": 5,
+        "nome": "Sachê Úmido para Gatos (caixa com 12)",
+        "categoria": "racoes",
+        "animal": "Gatos",
+        "preco": 59.90,
+        "descricao": "Alimento úmido saboroso que ajuda a manter o gato bem hidratado.",
+        "imagem": "imagens/produtos/racao.svg"
+    },
+    {
+        "id": 6,
+        "nome": "Petisco Dental para Cães",
+        "categoria": "racoes",
+        "animal": "Cães",
+        "preco": 24.90,
+        "descricao": "Petisco mastigável que ajuda a reduzir o tártaro e refresca o hálito.",
+        "imagem": "imagens/produtos/racao.svg"
+    },
+    {
+        "id": 7,
+        "nome": "Coleira Ajustável Tamanho M",
+        "categoria": "acessorios",
+        "animal": "Cães",
+        "preco": 34.90,
+        "descricao": "Coleira resistente com fecho de segurança e ajuste de tamanho.",
+        "imagem": "imagens/produtos/acessorio.svg"
+    },
+    {
+        "id": 8,
+        "nome": "Peitoral Confortável",
+        "categoria": "acessorios",
+        "animal": "Cães",
+        "preco": 59.90,
+        "descricao": "Peitoral acolchoado que distribui a pressão e evita puxões no pescoço.",
+        "imagem": "imagens/produtos/acessorio.svg"
+    },
+    {
+        "id": 9,
+        "nome": "Cama Macia Tamanho M",
+        "categoria": "acessorios",
+        "animal": "Cães e gatos",
+        "preco": 129.90,
+        "descricao": "Cama com bordas altas e capa removível, fácil de lavar.",
+        "imagem": "imagens/produtos/acessorio.svg"
+    },
+    {
+        "id": 10,
+        "nome": "Arranhador com Torre",
+        "categoria": "acessorios",
+        "animal": "Gatos",
+        "preco": 139.90,
+        "descricao": "Arranhador com plataformas e brinquedo pendurado para diversão e exercício.",
+        "imagem": "imagens/produtos/acessorio.svg"
+    },
+    {
+        "id": 11,
+        "nome": "Brinquedo Mordedor de Corda",
+        "categoria": "acessorios",
+        "animal": "Cães",
+        "preco": 19.90,
+        "descricao": "Corda de algodão resistente, ideal para brincar de cabo de guerra.",
+        "imagem": "imagens/produtos/acessorio.svg"
+    },
+    {
+        "id": 12,
+        "nome": "Shampoo Neutro 500 ml",
+        "categoria": "higiene",
+        "animal": "Cães e gatos",
+        "preco": 29.90,
+        "descricao": "Shampoo suave, com pH adequado para a pele sensível dos animais.",
+        "imagem": "imagens/produtos/higiene.svg"
+    },
+    {
+        "id": 13,
+        "nome": "Tapete Higiênico (30 unidades)",
+        "categoria": "higiene",
+        "animal": "Cães",
+        "preco": 69.90,
+        "descricao": "Tapete com alta absorção e controle de odores para filhotes e cães idosos.",
+        "imagem": "imagens/produtos/higiene.svg"
+    },
+    {
+        "id": 14,
+        "nome": "Areia Sanitária 4 kg",
+        "categoria": "higiene",
+        "animal": "Gatos",
+        "preco": 22.90,
+        "descricao": "Areia que forma torrões firmes e facilita a limpeza da caixa.",
+        "imagem": "imagens/produtos/higiene.svg"
+    },
+    {
+        "id": 15,
+        "nome": "Escova Removedora de Pelos",
+        "categoria": "higiene",
+        "animal": "Cães e gatos",
+        "preco": 27.90,
+        "descricao": "Escova com cerdas macias que remove pelos soltos e massageia a pele.",
+        "imagem": "imagens/produtos/higiene.svg"
+    },
+    {
+        "id": 16,
+        "nome": "Consulta Veterinária",
+        "categoria": "servicos",
+        "animal": "Cães e gatos",
+        "preco": 150.00,
+        "descricao": "Avaliação clínica completa, com orientação sobre alimentação e prevenção. Agendamento pelo formulário de contato.",
+        "imagem": "imagens/produtos/servico.svg"
+    },
+    {
+        "id": 17,
+        "nome": "Banho e Tosa",
+        "categoria": "servicos",
+        "animal": "Cães e gatos",
+        "preco": 70.00,
+        "descricao": "Higiene e cuidado com carinho. O valor é a partir de e varia conforme o porte e o tipo de pelagem.",
+        "imagem": "imagens/produtos/servico.svg"
+    },
+    {
+        "id": 18,
+        "nome": "Vacinação (por dose)",
+        "categoria": "servicos",
+        "animal": "Cães e gatos",
+        "preco": 90.00,
+        "descricao": "Aplicação de vacinas com acompanhamento do veterinário e carteirinha atualizada.",
+        "imagem": "imagens/produtos/servico.svg"
+    }
+]

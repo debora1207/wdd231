@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mansão dos Bichos | Pet shop com serviços veterinários</title>
+    <meta name="description"
+        content="Pet shop com consulta veterinária, vacinação, banho e tosa, rações e acessórios. Agende o atendimento do seu cão ou gato.">
+    <meta name="author" content="Debora Queiroz">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mansão dos Bichos | Pet shop com serviços veterinários">
+    <meta property="og:description"
+        content="Pet shop com consulta veterinária, vacinação, banho e tosa, rações e acessórios. Agende o atendimento do seu cão ou gato.">
+    <meta property="og:image" content="https://debora1207.github.io/wdd231/projeto-final/imagens/capa-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="400">
+    <meta property="og:url" content="https://debora1207.github.io/wdd231/projeto-final/">
+
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/mansao.css">
+
+    <script type="module" src="scripts/menu.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <a class="marca" href="index.html">
+            <img src="imagens/logo.webp" alt="Logotipo" width="64" height="64">
+            <span>Mansão dos Bichos</span>
+        </a>
+        <button id="botaoMenu" type="button" aria-expanded="false" aria-controls="menuPrincipal">
+            <span class="icone-menu" aria-hidden="true">&#9776;</span>
+            <span>Menu</span>
+        </button>
+        <nav id="menuPrincipal" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="produtos.html">Produtos e Serviços</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" aria-labelledby="titulo-banner">
+            <img src="imagens/banner-pet.webp" srcset="imagens/banner-pet-800.webp 800w, imagens/banner-pet.webp 1600w"
+                sizes="(min-width: 70rem) 70rem, 100vw"
+                alt="Banner da Mansão dos Bichos com três cachorros e dois gatos apoiados em uma placa de madeira. Texto: Tudo o que seu pet precisa, em um só lugar! Rações, acessórios, banho e tosa e cuidados especiais."
+                width="1600" height="533">
+            <div>
+                <h1 id="titulo-banner">Cuidado de verdade para o seu melhor amigo</h1>
+                <p>Rações, acessórios, vacinação, consultas e banho e tosa em um só lugar.</p>
+                <a class="botao" href="contato.html">Agendar atendimento</a>
+            </div>
+        </section>
+
+        <section class="painel" aria-labelledby="titulo-sobre">
+            <h2 id="titulo-sobre">Sobre Nós</h2>
+            <p>A Mansão dos Bichos é um lugar acolhedor, onde cães e gatos são tratados como moradores especiais da
+                casa. Reunimos pet shop e atendimento veterinário para que você cuide do seu melhor amigo sem correria.
+            </p>
+        </section>
+
+        <section aria-labelledby="titulo-servicos">
+            <h2 id="titulo-servicos">Serviços</h2>
+            <ul class="cartoes">
+                <li>
+                    <h3>Consulta veterinária</h3>
+                    <p>Atendimento clínico e acompanhamento da saúde do seu pet.</p>
+                </li>
+                <li>
+                    <h3>Banho e tosa</h3>
+                    <p>Higiene e cuidado com carinho, do filhote ao idoso.</p>
+                </li>
+                <li>
+                    <h3>Vacinação</h3>
+                    <p>Vacinas em dia para proteger o seu amigo.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="titulo-produtos">
+            <h2 id="titulo-produtos">Produtos</h2>
+            <ul class="cartoes">
+                <li>
+                    <h3>Rações</h3>
+                    <p>Opções para cães e gatos de todas as idades.</p>
+                </li>
+                <li>
+                    <h3>Acessórios</h3>
+                    <p>Coleiras, camas, brinquedos e muito mais.</p>
+                </li>
+                <li>
+                    <h3>Higiene</h3>
+                    <p>Shampoos, tapetes higiênicos e itens de limpeza.</p>
+                </li>
+            </ul>
+            <p><a href="produtos.html">Ver todos os produtos e serviços</a></p>
+        </section>
+
+        <div class="info">
+            <section class="painel" aria-labelledby="titulo-horarios">
+                <h2 id="titulo-horarios">Horários</h2>
+                <ul>
+                    <li>Segunda a sexta: 8h às 19h</li>
+                    <li>Sábado: 8h às 16h</li>
+                    <li>Domingo e feriados: fechado</li>
+                </ul>
+            </section>
+
+            <section class="painel" aria-labelledby="titulo-contato">
+                <h2 id="titulo-contato">Contato</h2>
+                <address>
+                    Rua das Palmeiras, 120 – São Paulo, SP<br>
+                    Telefone: (11) 4000-0000<br>
+                    E-mail: contato@mansaodosbichos.com.br
+                </address>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mansão dos Bichos &bull; Debora Queiroz &bull; Projeto WDD 231</p>
+        <ul>
+            <li><a href="atribuicoes.html">Atribuições</a></li>
+            <li><a href="#">Vídeo de demonstração</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>
