@@ -1,3 +1,5 @@
+/* Mansão dos Bichos:para telas pequenas */
+
 :root {
     --verde: #1F5F5B;
     --amarelo: #F2B632;
@@ -242,67 +244,6 @@ footer a {
     color: var(--branco);
 }
 
-/* Telas grandes */
-@media (min-width: 48rem) {
-    header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 0.25rem max(1rem, calc((100% - 70rem) / 2));
-    }
-
-    #botaoMenu {
-        display: none;
-    }
-
-    nav {
-        display: block;
-        background-color: transparent;
-    }
-
-    nav ul {
-        display: flex;
-        gap: 0.25rem;
-    }
-
-    nav a {
-        padding: 0.8rem 1.25rem;
-        color: var(--verde);
-        border-bottom: 0;
-        border-radius: 0.5rem;
-    }
-
-    nav a[aria-current="page"] {
-        color: var(--verde);
-        box-shadow: inset 0 -4px 0 var(--amarelo);
-    }
-
-    nav a:focus-visible {
-        outline-color: var(--verde);
-        outline-offset: 2px;
-    }
-
-    main {
-        padding: 1.5rem 1rem;
-    }
-
-    .banner div {
-        padding: 1.5rem 2rem 2rem;
-    }
-
-    .banner h1 {
-        font-size: 2.6rem;
-    }
-
-    .cartoes {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .info {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
 /* Página de produtos */
 .controles {
     display: flex;
@@ -434,18 +375,6 @@ dialog::backdrop {
     line-height: 1;
 }
 
-@media (min-width: 40rem) {
-    .produtos {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (min-width: 64rem) {
-    .produtos {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
 /* Página de contato e agendamento */
 .contato-grade,
 .lateral {
@@ -555,21 +484,4 @@ button.botao {
 
 .resumo dd {
     margin: 0 0 0.75rem;
-}
-
-@media (min-width: 48rem) {
-    .contato-grade {
-        grid-template-columns: 3fr 2fr;
-        align-items: start;
-    }
-
-    .resumo {
-        display: grid;
-        grid-template-columns: max-content 1fr;
-        gap: 0.5rem 1.5rem;
-    }
-
-    .resumo dd {
-        margin: 0;
-    }
 }
