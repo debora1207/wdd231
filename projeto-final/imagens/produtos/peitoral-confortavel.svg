@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Peitoral Confortável</title><desc id="desc">Ilustração vetorial para o catálogo Mansão dos Bichos.</desc>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F078A8"/><stop offset="1" stop-color="#164A7A"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#24415A" flood-opacity=".15"/></filter></defs>
+<ellipse cx="256" cy="438" rx="145" ry="19" fill="#DCE7EF" opacity=".7"/><g filter="url(#shadow)" stroke-linejoin="round"><path d="M166 120 Q256 176 346 120 L395 250 Q330 313 256 284 Q182 313 117 250Z" fill="#F078A8" stroke="#164A7A" stroke-width="12"/><path d="M174 143 L224 238 M338 143 L288 238 M224 238 Q256 258 288 238" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/><rect x="225" y="225" width="62" height="46" rx="10" fill="#E9EEF4" stroke="#25364A" stroke-width="6"/></g></svg>

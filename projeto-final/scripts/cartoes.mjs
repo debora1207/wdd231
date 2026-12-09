@@ -18,7 +18,7 @@ function criarCartao(produto, favorito) {
 
     return `
         <li class="produto">
-            <img src="${produto.imagem}" alt="" width="200" height="150" loading="lazy">
+            <img src="${produto.imagem}" alt="" width="512" height="512" loading="lazy">
             <div class="produto-corpo">
                 <h2>${produto.nome}</h2>
                 <p class="produto-info">${nomesCategorias[produto.categoria]} &bull; ${produto.animal}</p>
